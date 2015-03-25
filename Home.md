@@ -1,4 +1,5 @@
-Welcome to the aijam-2015 wiki!
+# Information for the Game
+Kinda a design document, but done kinda silly-like
 
 ## Pictures
 
@@ -8,3 +9,5 @@ Welcome to the aijam-2015 wiki!
 
 ## Libraries
 * https://github.com/kikito/middleclass : Middleclass, object-oriented stuff for Lua
+* http://vrld.github.io/HardonCollider/index.html : HardonCollider, checks for object collision
+* https://github.com/kikito/anim8 : anim8, a library to handle spritesheet animation for LOVE2D
