@@ -1,7 +1,6 @@
 Welcome to the aijam-2015 wiki!
 
-==Pictures
+## Pictures
 
 * http://flockdraw.com/gallery/view/2013803
-
-http://flockdraw.com/gallery/view/2013810
+* http://flockdraw.com/gallery/view/2013810
